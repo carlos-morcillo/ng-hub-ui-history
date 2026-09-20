@@ -8,7 +8,17 @@
 		"undo",
 		"redo",
 		"signals",
-		"angular"
+		"angular",
+		"undo-redo",
+		"state-management",
+		"store",
+		"time-travel",
+		"transactions",
+		"diff",
+		"patch",
+		"reactive-forms",
+		"angular-library",
+		"typescript"
 	],
 	"license": "MIT",
 	"repository": {
