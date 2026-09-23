@@ -95,7 +95,7 @@ lógica/store, por lo que no tiene sección de variables CSS.
 npm install ng-hub-ui-history
 ```
 
-**Dependencias peer:** `@angular/common`, `@angular/core`, `@angular/forms` (`>=18.0.0`) y `rxjs` (`>=7.5.0`).
+**Dependencias peer:** `@angular/common`, `@angular/core`, `@angular/forms` (`>=16.0.0`) y `rxjs` (`>=7.5.0`).
 
 ## Uso rápido
 

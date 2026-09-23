@@ -93,7 +93,7 @@ CSS-variables section.
 npm install ng-hub-ui-history
 ```
 
-**Peer dependencies:** `@angular/common`, `@angular/core`, `@angular/forms` (`>=18.0.0`) and `rxjs` (`>=7.5.0`).
+**Peer dependencies:** `@angular/common`, `@angular/core`, `@angular/forms` (`>=16.0.0`) and `rxjs` (`>=7.5.0`).
 
 ## Quick Start
 
